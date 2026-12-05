@@ -2,25 +2,26 @@
 
 Замените `[[...]]` своими ссылками. Если запись открывается только в закрытом портале, рядом с URL укажите её название и назначение в обычном тексте. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
 
-Проект: [[ССЫЛКА_НА_СУЩЕСТВУЮЩИЙ_ПРОЕКТ_СЕВЕР]]
+Репозиторий:https://github.com/gkfosl?tab=repositories
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_С_R1_R5_И_P1_P5]]
+Проект: https://gkfosl.bitrix24.ru/workgroups/?c_element=left_menu&c_section=bi_constructor
 
-Задача В: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_В]]
+Источник требований: https://gkfosl.bitrix24.ru/company/personal/user/1/tasks/task/view/16/
 
-Задача Г: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_Г]]
+Задача В: https://gkfosl.bitrix24.ru/company/personal/user/1/tasks/task/view/16/
 
-Бриф: [[ССЫЛКА_НА_РАБОЧИЙ_БРИФ]]
+Задача Г:  https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/16/
 
-Канбан: [[ССЫЛКА_НА_КАНБАН_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
+Бриф: https://gkfosl.bitrix24.ru/doc/dbrgBrNKWzHgx5dUwnsB/edit
 
-Календарь: [[ССЫЛКА_НА_КАЛЕНДАРЬ_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
+Канбан: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/?F_STATE=sVo0
 
-Гант или план: [[ССЫЛКА_НА_ГАНТ_ПЛАН_ИЛИ_ЗАПИСЬ_ОБ_ОГРАНИЧЕНИИ]]
+Календарь: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/?F_STATE=sV1o0
 
-Обсуждение задачи В: [[ССЫЛКА_НА_ОБСУЖДЕНИЕ_С_ВОПРОСОМ_И_РЕШЕНИЕМ]]
+Гант или план: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/?F_STATE=sVg0
+
+Обсуждение задачи В: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/16/
 
 ## Итог связности
 

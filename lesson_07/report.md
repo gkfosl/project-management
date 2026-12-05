@@ -2,23 +2,22 @@
 
 Замените `[[...]]` своими ссылками. Если запись открывается только в закрытом портале, рядом с URL укажите её название и назначение в обычном тексте. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий:https://github.com/gkfosl?tab=repositories
 
-Проект: [[ССЫЛКА_НА_СУЩЕСТВУЮЩИЙ_ПРОЕКТ_СЕВЕР]]
+Проект: https://gkfosl.bitrix24.ru/workgroups/?c_element=left_menu&c_section=bi_constructor
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_С_R1_R5_И_P1_P5]]
+Источник требований: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/18/
 
-Задача В: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_В]]
+Задача В: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/16/
 
-Задача Г: [[ССЫЛКА_НА_СУЩЕСТВУЮЩУЮ_ЗАДАЧУ_Г]]
+Задача Г: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/18/
 
-Бриф: [[ССЫЛКА_НА_РАБОЧИЙ_БРИФ]]
+Бриф: https://gkfosl.bitrix24.ru/doc/dbrgBrNKWzHgx5dUwnsB/edit
 
-Настройка напоминания или ручной контроль: [[ССЫЛКА_НА_ЗАПОЛНЕННУЮ_ФОРМУ_ИЛИ_РУЧНОЙ_МАРШРУТ]]
+Настройка напоминания или ручной контроль: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/18/
 
-Замечание или сценарий: [[ССЫЛКА_НА_ЗАПИСЬ_ПРОВЕРКИ]]
-
-Контрольная точка: [[ССЫЛКА_НА_ПРАВИЛО_ИЛИ_РУЧНОЙ_МАРШРУТ]]
+Замечание или сценарий: https://gkfosl.bitrix24.ru/doc/nL7n6OuiiissHCncTmU8/edit
+Контрольная точка: https://gkfosl.bitrix24.ru/workgroups/group/2/tasks/task/view/18/
 
 Решение или передача на доработку: [[ССЫЛКА_НА_ЗАПИСЬ_В_ЗАДАЧЕ_ИЛИ_ДОКУМЕНТЕ]]
 
